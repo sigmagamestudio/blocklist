@@ -1,53 +1,31 @@
 {
-  "version": 2,
-  "help": "Инструкция — в README.md этого репозитория. Изменения подхватываются приложением само, без обновления.",
-  "domains": {
-    "shikimori": [
-      "https://shikimori.co",
-      "https://shikimori.io",
-      "http://sakura.shikimori.site"
-    ],
-    "kg_portal": [
-      "https://kg-portal.ru"
-    ],
-    "kodik_player": [
-      "https://kodikplayer.com",
-      "https://kodik.info",
-      "https://kodik.biz",
-      "https://kodik.cc",
-      "https://aniqit.com"
-    ],
-    "kodik_api": [
-      "https://kodik-api.com",
-      "https://kodikapi.com"
-    ],
-    "animego": [
-      "https://animego.org"
-    ],
-    "aniboom": [
-      "https://aniboom.one"
-    ],
-    "anilibria": [
-      "https://anilibria.top"
-    ],
-    "rutube": [
-      "https://rutube.ru"
-    ],
-    "animelib_api": [
-      "https://api.cdnlibs.org"
-    ],
-    "mangalib": [
-      "https://mangalib.me"
-    ]
-  },
-  "manga_other_enabled": true,
+  "version": 1,
+  "note": "Чёрный список SakugaWave. Чтобы заблокировать тайтл — добавьте запись в blocked, чтобы РАЗБЛОКИРОВАТЬ — удалите её или поставьте \"enabled\": false. Приложение подхватывает изменения само, без обновления.",
+  "manga_other_enabled": false,
   "new_year": true,
-  "tg_promo": true,
+  "tg_promo": false,
   "tg_promo_url": "https://t.me/EXTRACTIONPOINTAPP",
   "yani_application": "cpu0ctq_6uxeh5bp",
-  "tokens": {
-    "mwx_hentailib": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiZDA1ZTkyY2EzOGU1MjQ5MmE2ZTY1NjAyZGYxNjAzMWYyOTkyZTlhOGU5MjU5N2Y2MGI3ZTg4NGNlZDFlN2E2NmY4YTkwNDU5MWM2N2ZmNmYiLCJpYXQiOjE3OTI1NzQxODguMjI4MDcyLCJuYmYiOjE3OTI1NzQxODguMjI4MDczLCJleHAiOjE3OTUyNTI1ODguMjI1NjcyLCJzdWIiOiI3MjUiLCJzY29wZXMiOltdfQ.pNTpvKTCiy75F75AmXJkPSUPzMaFZC085gElNObjw1n--ZQcxqk2nNdglyAVIutO3qdtv0cEmRX1r4IDsYpJjUNTRIhirbGlA_E0MPobrRGjWR_iyBxNtt8Wq24OJZP7BCgjnkEba4T43269sqV_ErpITdf3IpCwydwPtQ_fhYOm9Wma_fS-t4e5CrERZktNelJ5oUzkac1iwxQOcX_cRdKaZ5clbNWWcbJPuxr-GQKtSP8ZRwjgP5y-U-rJVlqvfLEgx3epVns89NadCACu1550d3By8LcCLefZ8d_kVGKmavuLXXsejRcsRL8jHrFkatkA4eE-ltoB1gRS0TG4D1Iv4TAfySuS1u6rRglyb9-DC310IPQPQDwxiLhLE2MR9cBlClqSH7eTp-th4ns2zr3R5CUw0tj9_h2TOJsODU4jHRCVmN8uHBXDXFTUmaE9QaCoEa0LH1lAbZ7nVlB_oT9Z5nwVC-vsS11C3vdA6N2IOr78qBfgEDYxyQ0TjhiClIyhu9-O4q19RYeU4nRQ9RPGTkTFR6gf1GWX4AXwNBmgcgP3dNrUBcIw6FWPrHrC1BtimbU_9Nr1P92G7tWdvzWHCsjacw0H3ipvGctil32QnJp2freZXm4A_J3Fa2CUW08PYR-d8n97YIrGgGHhFh3GRZZQv7dTShplKmAnxiE"
+  "domains": {
+    "shikimori": [
+      "https://shikimori.rip",
+      "https://shikimori.io",
+      "https://shikimori.co",
+      "http://sakura.shikimori.site"
+    ],
+    "shikimori_web": [
+      "https://shikimori.rip",
+      "https://shikimori.co",
+      "https://shikimori.io"
+    ],
+    "shikimori_auth": [
+      "https://shikimori.io"
+    ]
   },
+  "tokens": {
+    "mwx_hentailib": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiY2FmMjdlZjFiNmMyNGY0MGJhZGI4MWIzNGQ2ZWVmYTAzMjk0ZGZmNTUxNDBkMGY0NWQ2YjRkODhmZGI3YWJhNzAyZjljOTcwYjY3ZmVmOWUiLCJpYXQiOjE3OTc1MzUxOTguMTQ2MTQ3LCJuYmYiOjE3OTc1MzUxOTguMTQ2MTQ5LCJleHAiOjE4MDAyMTM1OTguMTQwMjksInN1YiI6IjEyMTQ2MjUwIiwic2NvcGVzIjpbXX0.Qqxt1PIC_JCawcFC09jebwRC85M6ZBOHa6C7Ro76SrZmM-DNS5kx36BktCNffaj1485juAYCJpZemsYxA6Lg3PSv9haI0q-mgqxz_L-Pn-RNSfoo7ZHIiSGJE3dvpG8zy4mXQQ3AS5zh_wOrG24PPGx1IsFZaoutlr_iyXgmPkHnndER1ATebFm45W-9XEXHY8svZK0c6uwEYtKth2g9B_6wGBR99awP-qpjDAyXDH366AJUWwpSF3BbKX2s94bqETqfoIZQWgylTqc7aqe9JqhRaBNjffQiEU_X0bUdr_-DPzMZhl677HHK9ZGCfv35qDSrgF3tO0oTqy6QXd4DlvutpmkDHHkAQWQrCpKZ_3u0MJFD62_pxKZhNRWMXnvsPCYTFAeVpOqzrdHkttLkqBK_u7aUlA88B3Lqbj4N1_dM4ot0qMynnbPUELMy-420DQ-JICssyhJyoUjNFPDp31fUjmhq276KACSjVmHQcunShlpXy0qQqbVJJUdxlItFPyr886TlG56tg3xJF0x4fPQCofunMs1S2Tx1fW27MMoh4krdkQNyoLafIRFgYDoAEH2zYgBC9VDpGTcPKG8gsqZzcWYKlkPvLPQfEeXtEG624kv2GhH1qHgt08q5Hqm3-uEqlxDp6SWQBSwABQJSkxd2iaIeKbMq9hb6msz0wu4","refresh_token":"def5020098819b0bbe7d658f872a148c97b059abd127bc4dc85befa79774462f8c1f9bec2d8a43c98b6c224916e16b0722f97049bf9a0218875904207e87f57e6b58117bb57e866a80bd7172a117ba3f70c45e0ebf238a31c9c0766ab563eff6bf3cb5b8a78ce4dd34deff6ca1180ddddeaaeeff1ba05b0c124f5a7123d91f2bbda6f439bf75545023e2c2e2122d8428f80cf38006e1357119d5f255c48e7a79e95dd8f8fbabe3728f0f81646c6c99d5aa8227daeeeaed5ff80816fc7ae3d7620bf62e53614af4c061de8e0ff6c4d2a968b028485191093c2dcbfd3279013c15c63a63cced680d14f3a819713e8cb61c3ff195850187d89bc95d715f9df2aed696e3f6e6e3ff6e8fd4e67a970da0115b98390876632aabfc1e5950b708d50d6f54d6c94109fe3139e01a106c6bf146e05e30fe993ec2a4746f5211216f03254f96775ddf6856d6919a282b9a39970d07adca0d58311e400fe93ffaece6919bc328ebff8c2fbc72b4"
+  },
+  "config_note": "new_year: true — новогоднее оформление приложения и поздравление 1 января в 00:00 (false — выключить). tg_promo: true — ненавязчивый случайный показ окна с предложением подписаться на Telegram-канал (false — выключить); tg_promo_url — ссылка на канал. manga_other_enabled: false — спрятать раздел «Прочие» в манге целиком (true — показать). tokens — актуальные токены доступа источников (HentaiLib: значение заголовка Authorization). Файл публичный: токен виден всем.",
   "blocked": [
     {
       "title": "Death Note",
